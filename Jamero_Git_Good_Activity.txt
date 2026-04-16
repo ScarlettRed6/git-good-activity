@@ -1,1 +1,5 @@
 Hello PALDO!
+
+
+- NEW FEATURE -
+PALDO! 2.0
