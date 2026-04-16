@@ -1,5 +1,10 @@
 Hello PALDO!
 
 
+<<<<<<< HEAD
 - MASTER BRANCH FEATURE - 
 PALDO! 1.2
+=======
+- NEW FEATURE -
+PALDO! 2.0
+>>>>>>> feature-login
